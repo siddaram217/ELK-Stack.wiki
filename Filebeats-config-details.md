@@ -24,7 +24,7 @@ Step 2) configuration for multi line options(by default filebeat read single lin
   # Note: After is the equivalent to previous and before is the equivalent to to next in Logstash
   multiline.match: after
 
-
+https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-input-log.html
 
 
 
