@@ -26,6 +26,8 @@ Step 2) configuration for multi line options(by default filebeat read single lin
 
 https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-input-log.html
 
+https://github.com/rahulsinghai/elasticsearch-ingest-attachment-plugin-example
+
 
 
 
