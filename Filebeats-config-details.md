@@ -28,6 +28,7 @@ https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-input-log.html
 
 https://github.com/rahulsinghai/elasticsearch-ingest-attachment-plugin-example
 
+https://www.elastic.co/guide/en/logstash/6.0/logstash-config-for-filebeat-modules.html#parsing-system
 
 
 
