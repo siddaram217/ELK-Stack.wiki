@@ -33,4 +33,18 @@ https://www.elastic.co/guide/en/logstash/6.0/logstash-config-for-filebeat-module
 https://github.com/logstash-plugins/logstash-patterns-core/tree/master/patterns
 
 
+2019-01-06T00:01:06.006Z] [com.spring.filters.CustomFilter] [localhost-startStop-2] [28] [INFO ] inside filter destroy
+
+%{TIMESTAMP_ISO8601:date}\s%{JAVACLASS:className}\s%{WORD:method}\s%{NUMBER:lineNumber}\s%{LOGLEVEL:logLevel}\s%{GREEDYDATA:message}
+
+filter{
+grok{
+	match=>{"message"=>"\[%{TIMESTAMP_ISO8601:date}\]\s\[%{JAVACLASS:className}\]\s\[%{DATA:Thread}\]\s\[%{NUMBER:lineNumber}\]\s\[%{LOGLEVEL:logLevel}\s\]\s%{GREEDYDATA:message}"}
+	}
+}
+
+\[%{TIMESTAMP_ISO8601:date}\]\s\[%{JAVACLASS:className}\]\s\[%{DATA:Thread}\]\s\[%{NUMBER:lineNumber}\]\s\[%{LOGLEVEL:logLevel}\s\]\s%{GREEDYDATA:message}
+
+https://www.youtube.com/watch?v=FZeN_wIh_pM
+
 
