@@ -30,5 +30,7 @@ https://github.com/rahulsinghai/elasticsearch-ingest-attachment-plugin-example
 
 https://www.elastic.co/guide/en/logstash/6.0/logstash-config-for-filebeat-modules.html#parsing-system
 
+https://github.com/logstash-plugins/logstash-patterns-core/tree/master/patterns
+
 
 
