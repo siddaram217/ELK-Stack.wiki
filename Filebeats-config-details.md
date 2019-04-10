@@ -47,4 +47,5 @@ grok{
 
 https://www.youtube.com/watch?v=FZeN_wIh_pM
 
-
+(?<ClinetIP>[\[\w\s*\]]+)
+\[%{TIMESTAMP_ISO8601:date}\]\s\[%{JAVACLASS:className}\]\s\[%{DATA:Thread}\]\s\[%{NUMBER:lineNumber}\]\s(?<ClinetIP>[\[\w\s?\]]+)\s%{GREEDYDATA:message}
