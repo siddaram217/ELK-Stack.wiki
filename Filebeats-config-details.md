@@ -51,3 +51,7 @@ https://www.youtube.com/watch?v=FZeN_wIh_pM
 \[%{TIMESTAMP_ISO8601:date}\]\s\[%{JAVACLASS:className}\]\s\[%{DATA:Thread}\]\s\[%{NUMBER:lineNumber}\]\s(?<ClinetIP>[\[\w\s?\]]+)\s%{GREEDYDATA:message}
 With Regular Expression :
 \[%{TIMESTAMP_ISO8601:date}\]\s\[%{JAVACLASS:className}\]\s\[%{DATA:Thread}\]\s\[%{NUMBER:lineNumber}\]\s\[(?<ClinetIP>[\w\s?]+)\]\s(?<message>[\w\s]+)
+
+%{TIMESTAMP_ISO8601:date}\,%{NUMBER:lineNumber}\s\[%{DATA:Thread}\]\s(?<loggerName>[\w\s?]+)\s%{JAVACLASS:className}\s\-\s%{GREEDYDATA:message}
+
+
