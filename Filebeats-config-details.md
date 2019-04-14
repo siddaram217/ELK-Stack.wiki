@@ -54,4 +54,5 @@ With Regular Expression :
 
 %{TIMESTAMP_ISO8601:date}\,%{NUMBER:lineNumber}\s\[%{DATA:Thread}\]\s(?<loggerName>[\w\s?]+)\s%{JAVACLASS:className}\s\-\s%{GREEDYDATA:message}
 
+https://www.elastic.co/guide/en/elasticsearch/reference/current/_updates_to_policies_not_managing_indices.html
 
