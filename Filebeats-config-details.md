@@ -56,3 +56,4 @@ With Regular Expression :
 
 https://www.elastic.co/guide/en/elasticsearch/reference/current/_updates_to_policies_not_managing_indices.html
 
+https://www.elastic.co/guide/en/elasticsearch/reference/current/index-lifecycle-management.html
