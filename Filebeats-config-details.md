@@ -57,3 +57,6 @@ With Regular Expression :
 https://www.elastic.co/guide/en/elasticsearch/reference/current/_updates_to_policies_not_managing_indices.html
 
 https://www.elastic.co/guide/en/elasticsearch/reference/current/index-lifecycle-management.html
+
+ "%{TIMESTAMP_ISO8601:logTime}\[(?<logLevel>[\w\s?]+)\]\[%{DATA:Thread}\]\[\]\[(?<serviceClass>[\w\.?]+)\s%{JAVACLASS:className}\.(?<mothod>[\w]+)\(%{NUMBER:lineNumber}\)\]"
+   "%{TIMESTAMP_ISO8601:logTime}\[(?<logLevel>[\w\s?]+)\]\[%{DATA:Thread}\]\[\]\[%{JAVAFILE:name}\s%{JAVACLASS:className}\.(?<mothod>[\w]+)\(%{NUMBER:lineNumber}\)\]"
