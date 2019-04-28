@@ -60,3 +60,6 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/index-lifecycle-
 
  "%{TIMESTAMP_ISO8601:logTime}\[(?<logLevel>[\w\s?]+)\]\[%{DATA:Thread}\]\[\]\[(?<serviceClass>[\w\.?]+)\s%{JAVACLASS:className}\.(?<mothod>[\w]+)\(%{NUMBER:lineNumber}\)\]"
    "%{TIMESTAMP_ISO8601:logTime}\[(?<logLevel>[\w\s?]+)\]\[%{DATA:Thread}\]\[\]\[%{JAVAFILE:name}\s%{JAVACLASS:className}\.(?<mothod>[\w]+)\(%{NUMBER:lineNumber}\)\]"
+
+https://www.tutorialkart.com/opennlp/apache-opennlp-tutorial/
+https://opennlp.apache.org/docs/1.9.1/manual/opennlp.html#tools.namefind.recognition
