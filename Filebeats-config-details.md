@@ -63,3 +63,6 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/index-lifecycle-
 
 https://www.tutorialkart.com/opennlp/apache-opennlp-tutorial/
 https://opennlp.apache.org/docs/1.9.1/manual/opennlp.html#tools.namefind.recognition
+
+
+X-pack-->for elasticsearch and kibana(Auth,graphs and sql query ....)
