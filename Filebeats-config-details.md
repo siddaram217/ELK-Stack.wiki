@@ -66,3 +66,6 @@ https://opennlp.apache.org/docs/1.9.1/manual/opennlp.html#tools.namefind.recogni
 
 
 X-pack-->for elasticsearch and kibana(Auth,graphs and sql query ....)
+
+allocation?v
+shards?v
