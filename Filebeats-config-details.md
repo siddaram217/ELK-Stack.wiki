@@ -69,3 +69,5 @@ X-pack-->for elasticsearch and kibana(Auth,graphs and sql query ....)
 
 allocation?v
 shards?v
+
+https://stackoverflow.com/questions/10665096/how-to-add-external-jar-to-maven-webapp-project
