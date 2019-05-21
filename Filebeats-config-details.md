@@ -71,3 +71,5 @@ allocation?v
 shards?v
 
 https://stackoverflow.com/questions/10665096/how-to-add-external-jar-to-maven-webapp-project
+
+https://stackoverflow.com/questions/21800726/using-spring-mvc-test-to-unit-test-multipart-post-request
