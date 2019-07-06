@@ -77,3 +77,5 @@ https://stackoverflow.com/questions/10665096/how-to-add-external-jar-to-maven-we
 https://stackoverflow.com/questions/21800726/using-spring-mvc-test-to-unit-test-multipart-post-request
 
 https://serverfault.com/questions/311610/how-to-increase-the-size-of-http-post-request-in-websphere
+
+https://www.ibm.com/support/knowledgecenter/SS4GSP_6.2.0/com.ibm.udeploy.tutorial.doc/topics/quickstart_createCompProcess.html
